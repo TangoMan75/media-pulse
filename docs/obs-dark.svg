@@ -21,12 +21,12 @@
   <g transform="translate(20, 120)">
     <g>
       <rect width="210" height="70" rx="12" fill="url(#cardGradient)" stroke="#1f2937"/>
-      <text x="15" y="30" class="value">14 millions</text>
+      <text x="15" y="30" class="value">13 millions</text>
       <text x="15" y="50" class="label">de visiteurs mensuels</text>
     </g>
     <g transform="translate(230, 0)">
       <rect width="210" height="70" rx="12" fill="url(#cardGradient)" stroke="#1f2937"/>
-      <text x="15" y="30" class="value">35 millions</text>
+      <text x="15" y="30" class="value">34 millions</text>
       <text x="15" y="50" class="label">de pages vues par mois</text>
     </g>
   </g>

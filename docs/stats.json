@@ -4,8 +4,13 @@
     "title": "Le Monde",
     "website": "https://www.lemonde.fr",
     "url": "https://www.acpm.fr/les-membres/support/209788754-1-1/lemonde-fr",
-    "lastUpdated": "2026-12-05T05:38:26.230Z",
+    "lastUpdated": "2026-12-12T13:18:42.518Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 108739643,
+        "pages": 323007866
+      },
       {
         "period": "2026-10",
         "visits": 118391594,
@@ -60,11 +65,6 @@
         "period": "2025-11",
         "visits": 111285122,
         "pages": 320995035
-      },
-      {
-        "period": "2025-10",
-        "visits": 143160198,
-        "pages": 395776082
       }
     ]
   },
@@ -73,8 +73,13 @@
     "title": "Nouvel Observateur",
     "website": "https://www.nouvelobs.com",
     "url": "https://www.acpm.fr/les-membres/support/2195865741-1-1/nouvelobs-com",
-    "lastUpdated": "2026-12-05T05:38:28.288Z",
+    "lastUpdated": "2026-12-12T13:18:44.525Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 10892662,
+        "pages": 30761708
+      },
       {
         "period": "2026-10",
         "visits": 11448225,
@@ -129,11 +134,6 @@
         "period": "2025-11",
         "visits": 17152666,
         "pages": 40206183
-      },
-      {
-        "period": "2025-10",
-        "visits": 20086265,
-        "pages": 43481857
       }
     ]
   },
@@ -142,8 +142,13 @@
     "title": "Télérama",
     "website": "https://www.telerama.fr",
     "url": "https://www.acpm.fr/les-membres/support/2760865027-1-1/telerama-fr",
-    "lastUpdated": "2026-12-05T05:38:30.291Z",
+    "lastUpdated": "2026-12-12T13:18:46.529Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 9430170,
+        "pages": 20949329
+      },
       {
         "period": "2026-10",
         "visits": 9098152,
@@ -198,11 +203,6 @@
         "period": "2025-11",
         "visits": 11545862,
         "pages": 22651098
-      },
-      {
-        "period": "2025-10",
-        "visits": 11495893,
-        "pages": 22608404
       }
     ]
   },
@@ -211,8 +211,13 @@
     "title": "Courrier International",
     "website": "https://www.courrierinternational.com",
     "url": "https://www.acpm.fr/les-membres/support/66163995-1-1/courrierinternational-com",
-    "lastUpdated": "2026-12-05T05:38:32.299Z",
+    "lastUpdated": "2026-12-12T13:18:48.529Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 7027533,
+        "pages": 11817299
+      },
       {
         "period": "2026-10",
         "visits": 6556449,
@@ -267,11 +272,6 @@
         "period": "2025-11",
         "visits": 7056730,
         "pages": 12186479
-      },
-      {
-        "period": "2025-10",
-        "visits": 7812796,
-        "pages": 13473968
       }
     ]
   },
@@ -280,8 +280,13 @@
     "title": "Le Monde Diplomatique",
     "website": "https://www.monde-diplomatique.fr",
     "url": "https://www.acpm.fr/les-membres/support/2826009072-1-1/monde-diplomatique-fr",
-    "lastUpdated": "2026-12-05T05:38:34.278Z",
+    "lastUpdated": "2026-12-12T13:18:50.501Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 535059,
+        "pages": 1011912
+      },
       {
         "period": "2026-10",
         "visits": 541253,
@@ -336,11 +341,6 @@
         "period": "2025-10",
         "visits": 622091,
         "pages": 1224392
-      },
-      {
-        "period": "2025-09",
-        "visits": 571171,
-        "pages": 1098264
       }
     ]
   },
@@ -349,8 +349,13 @@
     "title": "20 Minutes",
     "website": "https://www.20minutes.fr",
     "url": "https://www.acpm.fr/les-membres/support/3123034036-1-1/20minutes-fr",
-    "lastUpdated": "2026-12-05T05:38:36.144Z",
+    "lastUpdated": "2026-12-12T13:18:52.478Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 68746837,
+        "pages": 160533257
+      },
       {
         "period": "2026-10",
         "visits": 92356695,
@@ -393,8 +398,13 @@
     "title": "L'Équipe",
     "website": "https://www.lequipe.fr",
     "url": "https://www.acpm.fr/les-membres/support/3259181705-1-1/l-equipe-fr",
-    "lastUpdated": "2026-12-05T05:38:38.111Z",
+    "lastUpdated": "2026-12-12T13:18:54.450Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 74607068,
+        "pages": 355489034
+      },
       {
         "period": "2026-10",
         "visits": 73951121,
@@ -437,8 +447,13 @@
     "title": "Le Figaro",
     "website": "https://www.lefigaro.fr",
     "url": "https://www.acpm.fr/les-membres/support/2995709208-1-1/lefigaro-fr",
-    "lastUpdated": "2026-12-05T05:38:40.096Z",
+    "lastUpdated": "2026-12-12T13:18:56.408Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 131375150,
+        "pages": 266310501
+      },
       {
         "period": "2026-10",
         "visits": 137429365,
@@ -481,8 +496,13 @@
     "title": "Le Parisien",
     "website": "https://www.leparisien.fr",
     "url": "https://www.acpm.fr/les-membres/support/4191553381-1-1/leparisien-fr",
-    "lastUpdated": "2026-12-05T05:38:42.080Z",
+    "lastUpdated": "2026-12-12T13:18:58.389Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 54152324,
+        "pages": 87422144
+      },
       {
         "period": "2026-10",
         "visits": 58934928,
@@ -525,8 +545,13 @@
     "title": "Ouest-France",
     "website": "https://www.ouest-france.fr",
     "url": "https://www.acpm.fr/les-membres/support/3783111651-1-1/ouest-france-fr",
-    "lastUpdated": "2026-12-05T05:38:43.939Z",
+    "lastUpdated": "2026-12-12T13:19:00.401Z",
     "metrics": [
+      {
+        "period": "2026-11",
+        "visits": 154293212,
+        "pages": 339830184
+      },
       {
         "period": "2026-10",
         "visits": 174040465,
